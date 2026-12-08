@@ -1,0 +1,86 @@
+# FCMA DNS-over-HTTPS (DoH) Ad & Tracker Blocklist
+# Supported formats:
+#   - Plain domain:           ads.example.com
+#   - Hosts file format:      0.0.0.0 tracker.example.com
+#   - Adblock DNS syntax:     ||analytics.example.com^
+#   - Allowlist exception:    @@||allowed.example.com^
+#
+# Subdomains of any blocked domain are automatically blocked unless allowlisted.
+
+# Advertising networks
+||doubleclick.net^
+||googlesyndication.com^
+||googleadservices.com^
+||adservice.google.com^
+||pagead2.googlesyndication.com^
+||ads.yahoo.com^
+||advertising.com^
+||adnxs.com^
+||adsrvr.org^
+||criteo.com^
+||criteo.net^
+||outbrain.com^
+||taboola.com^
+||pubmatic.com^
+||rubiconproject.com^
+||openx.net^
+||casalemedia.com^
+||smartadserver.com^
+||amazon-adsystem.com^
+||ads-twitter.com^
+||ads.pinterest.com^
+||ads.tiktok.com^
+||ads.linkedin.com^
+||ads.reddit.com^
+||unityads.unity3d.com^
+||applovin.com^
+||vungle.com^
+||ironsrc.com^
+||chartboost.com^
+
+# Analytics & trackers
+||google-analytics.com^
+||analytics.google.com^
+||googletagmanager.com^
+||googletagservices.com^
+||app-measurement.com^
+||firebase-settings.crashlytics.com^
+||hotjar.com^
+||mixpanel.com^
+||segment.io^
+||segment.com^
+||amplitude.com^
+||appsflyer.com^
+||adjust.com^
+||branch.io^
+||kochava.com^
+||scorecardresearch.com^
+||quantserve.com^
+||newrelic.com^
+||bam.nr-data.net^
+||clarity.ms^
+||browser.events.data.microsoft.com^
+||telemetry.microsoft.com^
+||vortex.data.microsoft.com^
+||pixel.facebook.com^
+||an.facebook.com^
+||metrics.icloud.com^
+||xp.apple.com^
+||events.data.microsoft.com^
+||analytics.tiktok.com^
+||log-va.tiktokv.com^
+||sentry.io^
+||bugsnag.com^
+||flurry.com^
+||moatads.com^
+||omtrdc.net^
+||2o7.net^
+||demdex.net^
+||krxd.net^
+||bluekai.com^
+||exelator.com^
+||eyeota.net^
+||tapad.com^
+
+# Example allowlist exceptions (uncomment if needed)
+# @@||analytics.google.com^
