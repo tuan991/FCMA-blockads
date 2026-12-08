@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>DNSSettings</key>
+            <dict>
+                <key>DNSProtocol</key>
+                <string>HTTPS</string>
+                <key>ServerURL</key>
+                <string>https://doh.example.com/dns-query</string>
+            </dict>
+            <key>PayloadDescription</key>
+            <string>Configures encrypted DNS-over-HTTPS (RFC 8484) using your FCMA DoH server for ad and tracker blocking.</string>
+            <key>PayloadDisplayName</key>
+            <string>FCMA DNS-over-HTTPS</string>
+            <key>PayloadIdentifier</key>
+            <string>org.fcma.doh.dnssettings</string>
+            <key>PayloadType</key>
+            <string>com.apple.dnsSettings.managed</string>
+            <key>PayloadUUID</key>
+            <string>8C4E9F12-6A5B-4D31-9B10-4E2A7F8D1C01</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+        </dict>
+    </array>
+    <key>PayloadDescription</key>
+    <string>Replace https://doh.example.com/dns-query with your own HTTPS DoH endpoint before installing on iOS 14+ / macOS 11+.</string>
+    <key>PayloadDisplayName</key>
+    <string>FCMA Ad &amp; Tracker Blocker (DoH)</string>
+    <key>PayloadIdentifier</key>
+    <string>org.fcma.doh.profile</string>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadUUID</key>
+    <string>8C4E9F12-6A5B-4D31-9B10-4E2A7F8D1C00</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+</dict>
+</plist>
